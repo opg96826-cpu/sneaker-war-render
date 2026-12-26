@@ -1,0 +1,419 @@
+{
+  "title": "THE SNEAKER WAR",
+  "voiceover": "voiceover.mp3",
+  "duration": 296.0,
+  "stamp": [
+    "HERZOGENAURACH",
+    "1924"
+  ],
+  "music": {
+    "epic_from": 160.22,
+    "silence": [
+      [
+        40.0,
+        40.6
+      ],
+      [
+        159.55,
+        160.22
+      ],
+      [
+        189.4,
+        190.08
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "herzo_fehnturm",
+        "jesse_owens_spikes",
+        "owens_podium",
+        "adidas_outlet_2016",
+        "puma_hq_cox",
+        "pele_1970"
+      ],
+      "target": "herzo_aurach",
+      "year": {
+        "text": "1948",
+        "at": 1.1
+      },
+      "sub": "Herzogenaurach \u00b7 Bavaria",
+      "end": 6.5
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "herzo_aurach",
+      "label": "The Aurach River \u2014 A Divided Town",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.06,
+      "end": 16.0
+    },
+    {
+      "type": "plates",
+      "start": 16.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "herzo_fehnturm",
+          "ring_at": 16.9
+        },
+        {
+          "img": "adidas_stripes",
+          "ring_at": 17.5
+        },
+        {
+          "img": "puma_herzo",
+          "ring_at": 18.1
+        }
+      ],
+      "card": {
+        "head": "TOWN OF BENT NECKS",
+        "at": 16.5,
+        "lines": [
+          "Look at feet before speaking",
+          "Adidas pub vs. Puma bakery",
+          "Same cemetery, opposite sides"
+        ]
+      },
+      "end": 40.6
+    },
+    {
+      "type": "title",
+      "start": 40.6,
+      "in": "bfly",
+      "title": "THE SNEAKER WAR",
+      "sub": "Adidas vs. Puma",
+      "at": 40.8,
+      "sub_at": 42.4,
+      "end": 50.28
+    },
+    {
+      "type": "year",
+      "start": 50.28,
+      "in": "cut",
+      "image": "herzo_aurach_2",
+      "year": {
+        "text": "1924",
+        "at": 51.0,
+        "side": "right",
+        "info": "Mother's laundry room"
+      },
+      "foot": "Adi the cobbler \u00b7 Rudi the salesman",
+      "end": 57.52
+    },
+    {
+      "type": "postcard",
+      "start": 57.52,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "jesse_owens_spikes",
+          "label": "Handmade 1936 spikes"
+        },
+        {
+          "img": "adi_sculpture",
+          "label": "Adi Dassler"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1936 BERLIN GAMES",
+          "at": 79.4
+        },
+        {
+          "text": "Suitcase of spikes",
+          "at": 84.3
+        },
+        {
+          "text": "Jesse Owens wears them",
+          "at": 94.0
+        }
+      ],
+      "foot": "Four gold medals turn a workshop global",
+      "end": 96.2
+    },
+    {
+      "type": "plates",
+      "start": 96.2,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "jesse_owens_1936",
+          "ring_at": 97.1
+        },
+        {
+          "img": "owens_metcalfe",
+          "ring_at": 97.7
+        },
+        {
+          "img": "owens_podium",
+          "ring_at": 98.3
+        }
+      ],
+      "card": {
+        "head": "JESSE OWENS \u2014 1936",
+        "at": 96.7,
+        "lines": [
+          "Four Olympic gold medals",
+          "Tiny Bavarian workshop boom",
+          "Then WWII tore them apart"
+        ]
+      },
+      "end": 103.62
+    },
+    {
+      "type": "living",
+      "start": 103.62,
+      "in": "cut",
+      "image": "olympiastadion_berlin",
+      "label": "1943 Air Raid \u2014 A Fatal Misunderstanding",
+      "label_at": 104.2,
+      "zoom": 1.09,
+      "pan": -26,
+      "dark": 0.08,
+      "end": 135.28
+    },
+    {
+      "type": "year",
+      "start": 135.28,
+      "in": "cut",
+      "image": "herzo_base_aerial",
+      "year": {
+        "text": "1948",
+        "at": 135.9,
+        "side": "left",
+        "info": "The brothers split"
+      },
+      "foot": "Adidas on one bank \u00b7 Puma across the river",
+      "end": 144.64
+    },
+    {
+      "type": "plates",
+      "start": 144.64,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "adidas_outlet_2006",
+          "ring_at": 145.54
+        },
+        {
+          "img": "puma_hq_vision",
+          "ring_at": 146.14
+        },
+        {
+          "img": "owens_parade",
+          "ring_at": 146.74
+        }
+      ],
+      "card": {
+        "head": "ADIDAS & PUMA",
+        "at": 145.1,
+        "lines": [
+          "Adi + Das = three stripes",
+          "Rudi launches Puma",
+          "Blood feud begins in earnest"
+        ]
+      },
+      "end": 160.22
+    },
+    {
+      "type": "title",
+      "start": 160.22,
+      "in": "bfly",
+      "title": "1954",
+      "sub": "The Miracle of Bern",
+      "at": 160.5,
+      "sub_at": 162.0,
+      "end": 167.2
+    },
+    {
+      "type": "postcard",
+      "start": 167.2,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "wankdorf_memorial",
+          "label": "Wankdorf Stadium, Bern"
+        },
+        {
+          "img": "wankdorf_clock",
+          "label": "Final: 3 - 2 Germany"
+        }
+      ],
+      "lines": [
+        {
+          "text": "WORLD CUP FINAL",
+          "at": 167.7
+        },
+        {
+          "text": "Rain turns pitch to mud",
+          "at": 174.1
+        },
+        {
+          "text": "Screw-in studs win 3-2",
+          "at": 183.3
+        }
+      ],
+      "foot": "Rudi turned down the German coach months earlier",
+      "end": 190.08
+    },
+    {
+      "type": "living",
+      "start": 190.08,
+      "in": "grid",
+      "image": "adidas_copa",
+      "label": "Secret Weapon: Screw-In Leather Studs",
+      "label_at": 190.7,
+      "zoom": 1.09,
+      "pan": 24,
+      "dark": 0.06,
+      "end": 218.34
+    },
+    {
+      "type": "year",
+      "start": 218.34,
+      "in": "cut",
+      "image": "pele_1970",
+      "year": {
+        "text": "1970",
+        "at": 219.2,
+        "side": "right",
+        "info": "Puma breaks the Pele Pact"
+      },
+      "foot": "Pele ties his Puma boots at kickoff",
+      "end": 245.92
+    },
+    {
+      "type": "plates",
+      "start": 245.92,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "rudolf_dassler",
+          "ring_at": 246.82
+        },
+        {
+          "img": "adidas_superstar",
+          "ring_at": 247.42
+        },
+        {
+          "img": "puma_suede",
+          "ring_at": 248.02
+        }
+      ],
+      "card": {
+        "head": "EVEN FROM THE GRAVE",
+        "at": 246.4,
+        "lines": [
+          "1974: Rudi dies \u00b7 1978: Adi",
+          "Football & hip-hop icons",
+          "Rivalry refuses to die"
+        ]
+      },
+      "end": 259.54
+    },
+    {
+      "type": "postcard",
+      "start": 259.54,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "bolt_100m_09",
+          "label": "Berlin 2009 100m"
+        },
+        {
+          "img": "bolt_200m_09",
+          "label": "Usain Bolt (Puma)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "GLOBAL EMPIRES",
+          "at": 260.0
+        },
+        {
+          "text": "Adidas rules football",
+          "at": 260.8
+        },
+        {
+          "text": "Bolt shatters records",
+          "at": 264.6
+        }
+      ],
+      "foot": "From a laundry room to billion-dollar icons",
+      "end": 267.8
+    },
+    {
+      "type": "plates",
+      "start": 267.8,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "adidas_samba",
+          "ring_at": 268.7
+        },
+        {
+          "img": "puma_shoes",
+          "ring_at": 269.3
+        },
+        {
+          "img": "bolt_berlin_09",
+          "ring_at": 269.9
+        }
+      ],
+      "card": {
+        "head": "TWO IMMORTAL BRANDS",
+        "at": 268.3,
+        "lines": [
+          "Built together in 1924",
+          "Forged apart by fury",
+          "Shared workbench, split town"
+        ]
+      },
+      "end": 276.82
+    },
+    {
+      "type": "living",
+      "start": 276.82,
+      "in": "cut",
+      "image": "adidas_outlet_2016",
+      "label": "Adidas \u00b7 Herzogenaurach",
+      "label_at": 277.4,
+      "zoom": 1.08,
+      "pan": -22,
+      "dark": 0.06,
+      "end": 282.08
+    },
+    {
+      "type": "living",
+      "start": 282.08,
+      "in": "cut",
+      "image": "puma_hq_cox",
+      "label": "Puma \u00b7 Across the Aurach River",
+      "label_at": 282.7,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06,
+      "end": 288.2
+    },
+    {
+      "type": "endcard",
+      "start": 288.2,
+      "in": "tvoff",
+      "title": "THE SNEAKER WAR",
+      "sub": "Adidas vs. Puma \u00b7 Herzogenaurach",
+      "end": 296.0
+    }
+  ]
+}

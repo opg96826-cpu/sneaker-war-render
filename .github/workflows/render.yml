@@ -1,0 +1,118 @@
+name: Render The Sneaker War — Vintage 4K Ultra HD (50 Ubuntu Runners)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install audio dependencies
+        run: |
+          for i in 1 2 3; do
+            timeout 120 bash -c 'sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg' && break
+            sleep 5
+          done
+          which ffmpeg
+          pip install numpy scipy
+      - name: Generate piano/strings/taiko score + SFX + ducked mix
+        run: python3 scripts/sound.py shots.json --audio-only mixed_audio.m4a
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mixed-audio
+          path: mixed_audio.m4a
+          retention-days: 2
+
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9,
+                10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+                20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+                30, 31, 32, 33, 34, 35, 36, 37, 38, 39,
+                40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install render dependencies
+        run: |
+          for i in 1 2 3; do
+            timeout 120 bash -c 'sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg' && break
+            sleep 5
+          done
+          which ffmpeg
+          pip install numpy scipy pillow
+      - name: Render Sneaker War 4K chunk ${{ matrix.chunk }} / 50
+        env:
+          CHUNK: ${{ matrix.chunk }}
+          CHUNKS: 50
+          OUT_4K: "1"
+          CRF: "22"
+          PRESET: "medium"
+        run: python3 scripts/render.py shots.json video chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: chunk-${{ matrix.chunk }}.mp4
+          retention-days: 2
+
+  merge:
+    needs: [audio, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space & install ffmpeg
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /opt/hostedtoolcache/CodeQL 2>/dev/null || true
+          df -h
+          for i in 1 2 3; do
+            timeout 120 bash -c 'sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg' && break
+            sleep 5
+          done
+          which ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: mixed-audio
+          path: audio
+      - name: Concatenate 50 chunks and mux audio
+        run: |
+          ls -1v chunks/chunk-*.mp4 | awk '{print "file \x27"$0"\x27"}' > list.txt
+          wc -l list.txt
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy silent.mp4
+          rm -rf chunks
+          df -h
+          ffmpeg -y -i silent.mp4 -i audio/mixed_audio.m4a -c:v copy -c:a copy -movflags +faststart sneaker-war-adidas-vs-puma-4k.mp4
+          rm -f silent.mp4
+          ls -lh sneaker-war-adidas-vs-puma-4k.mp4
+          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate,channels sneaker-war-adidas-vs-puma-4k.mp4
+          ffmpeg -v info -i sneaker-war-adidas-vs-puma-4k.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume"
+      - name: Generate QC contact sheet
+        run: |
+          ffmpeg -y -i sneaker-war-adidas-vs-puma-4k.mp4 -vf "fps=1/16,scale=320:-2,tile=8x7" -frames:v 1 qc_sheet.jpg
+          ls -lh qc_sheet.jpg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sneaker-war-4k-video
+          path: |
+            sneaker-war-adidas-vs-puma-4k.mp4
+            qc_sheet.jpg
+            credits.json
+          retention-days: 3

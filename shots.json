@@ -1,29 +1,10 @@
 {
-  "title": "THE SNEAKER WAR",
-  "voiceover": "voiceover.mp3",
-  "duration": 296.0,
+  "duration": 895.0,
   "stamp": [
     "HERZOGENAURACH",
-    "1924"
+    "1948"
   ],
-  "music": {
-    "epic_from": 160.22,
-    "silence": [
-      [
-        40.0,
-        40.6
-      ],
-      [
-        159.55,
-        160.22
-      ],
-      [
-        189.4,
-        190.08
-      ]
-    ]
-  },
-  "music_db": -16,
+  "epic_from": 418.0,
   "shots": [
     {
       "type": "desk",
@@ -41,8 +22,7 @@
         "text": "1948",
         "at": 1.1
       },
-      "sub": "Herzogenaurach \u00b7 Bavaria",
-      "end": 6.5
+      "sub": "Herzogenaurach \u00b7 Bavaria"
     },
     {
       "type": "living",
@@ -52,66 +32,62 @@
       "label": "The Aurach River \u2014 A Divided Town",
       "label_at": 7.0,
       "zoom": 1.08,
-      "pan": 26,
-      "dark": 0.06,
-      "end": 16.0
+      "pan": 24,
+      "dark": 0.06
     },
     {
       "type": "plates",
-      "start": 16.0,
+      "start": 26.5,
       "in": "bfly",
       "plates": [
         {
           "img": "herzo_fehnturm",
-          "ring_at": 16.9
+          "ring_at": 27.4
         },
         {
           "img": "adidas_stripes",
-          "ring_at": 17.5
+          "ring_at": 28.0
         },
         {
           "img": "puma_herzo",
-          "ring_at": 18.1
+          "ring_at": 28.6
         }
       ],
       "card": {
         "head": "TOWN OF BENT NECKS",
-        "at": 16.5,
+        "at": 27.2,
         "lines": [
           "Look at feet before speaking",
           "Adidas pub vs. Puma bakery",
           "Same cemetery, opposite sides"
         ]
-      },
-      "end": 40.6
+      }
     },
     {
       "type": "title",
-      "start": 40.6,
+      "start": 70.5,
       "in": "bfly",
       "title": "THE SNEAKER WAR",
       "sub": "Adidas vs. Puma",
-      "at": 40.8,
-      "sub_at": 42.4,
-      "end": 50.28
+      "at": 70.8,
+      "sub_at": 72.6
     },
     {
       "type": "year",
-      "start": 50.28,
+      "start": 79.0,
       "in": "cut",
       "image": "herzo_aurach_2",
       "year": {
         "text": "1924",
-        "at": 51.0,
-        "side": "right",
-        "info": "Mother's laundry room"
+        "at": 80.0,
+        "side": "left",
+        "info": "Mother's laundry room, Bavaria"
       },
-      "foot": "Adi the cobbler \u00b7 Rudi the salesman",
-      "end": 57.52
+      "foot": "Adi the perfectionist \u00b7 Rudi the salesman"
     },
     {
       "type": "postcard",
-      "start": 57.52,
+      "start": 138.0,
       "in": "blurwash",
       "layout": "wide_portrait",
       "photos": [
@@ -126,118 +102,106 @@
       ],
       "lines": [
         {
+          "text": "1928: First Olympic gold",
+          "at": 147.2
+        },
+        {
           "text": "1936 BERLIN GAMES",
-          "at": 79.4
+          "at": 175.8
         },
         {
           "text": "Suitcase of spikes",
-          "at": 84.3
-        },
-        {
-          "text": "Jesse Owens wears them",
-          "at": 94.0
+          "at": 198.0
         }
       ],
-      "foot": "Four gold medals turn a workshop global",
-      "end": 96.2
-    },
-    {
-      "type": "plates",
-      "start": 96.2,
-      "in": "bfly",
-      "plates": [
-        {
-          "img": "jesse_owens_1936",
-          "ring_at": 97.1
-        },
-        {
-          "img": "owens_metcalfe",
-          "ring_at": 97.7
-        },
-        {
-          "img": "owens_podium",
-          "ring_at": 98.3
-        }
-      ],
-      "card": {
-        "head": "JESSE OWENS \u2014 1936",
-        "at": 96.7,
-        "lines": [
-          "Four Olympic gold medals",
-          "Tiny Bavarian workshop boom",
-          "Then WWII tore them apart"
-        ]
-      },
-      "end": 103.62
+      "foot": "One suitcase changed athletic history"
     },
     {
       "type": "living",
-      "start": 103.62,
+      "start": 209.0,
       "in": "cut",
       "image": "olympiastadion_berlin",
-      "label": "1943 Air Raid \u2014 A Fatal Misunderstanding",
-      "label_at": 104.2,
-      "zoom": 1.09,
-      "pan": -26,
-      "dark": 0.08,
-      "end": 135.28
-    },
-    {
-      "type": "year",
-      "start": 135.28,
-      "in": "cut",
-      "image": "herzo_base_aerial",
-      "year": {
-        "text": "1948",
-        "at": 135.9,
-        "side": "left",
-        "info": "The brothers split"
-      },
-      "foot": "Adidas on one bank \u00b7 Puma across the river",
-      "end": 144.64
+      "label": "Jesse Owens \u2014 Four Olympic Gold Medals",
+      "label_at": 210.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
     },
     {
       "type": "plates",
-      "start": 144.64,
+      "start": 232.0,
       "in": "bfly",
       "plates": [
         {
-          "img": "adidas_outlet_2006",
-          "ring_at": 145.54
+          "img": "owens_metcalfe",
+          "ring_at": 232.9
         },
         {
-          "img": "puma_hq_vision",
-          "ring_at": 146.14
+          "img": "owens_podium",
+          "ring_at": 233.5
         },
         {
           "img": "owens_parade",
-          "ring_at": 146.74
+          "ring_at": 234.1
         }
       ],
       "card": {
-        "head": "ADIDAS & PUMA",
-        "at": 145.1,
+        "head": "BERLIN 1936",
+        "at": 233.0,
         "lines": [
-          "Adi + Das = three stripes",
-          "Rudi launches Puma",
-          "Blood feud begins in earnest"
+          "Four gold medals in leather spikes",
+          "200,000+ pairs sold yearly",
+          "Front pages worldwide"
         ]
-      },
-      "end": 160.22
+      }
     },
     {
-      "type": "title",
-      "start": 160.22,
-      "in": "bfly",
-      "title": "1954",
-      "sub": "The Miracle of Bern",
-      "at": 160.5,
-      "sub_at": 162.0,
-      "end": 167.2
+      "type": "year",
+      "start": 278.0,
+      "in": "cut",
+      "image": "herzo_base_aerial",
+      "year": {
+        "text": "1943",
+        "at": 282.0,
+        "side": "right",
+        "info": "The bomb shelter misunderstanding"
+      },
+      "foot": "One bitter sentence destroys a brotherhood"
     },
     {
       "type": "postcard",
-      "start": 167.2,
+      "start": 353.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "adidas_samba",
+          "label": "Adidas \u2014 Three Stripes"
+        },
+        {
+          "img": "rudolf_dassler",
+          "label": "Rudolf Dassler"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1948: Factory split",
+          "at": 353.5
+        },
+        {
+          "text": "Karhu: 3 stripes + whiskey",
+          "at": 385.3
+        },
+        {
+          "text": "Ruda becomes Puma",
+          "at": 400.0
+        }
+      ],
+      "foot": "Two rival castles across the Aurach"
+    },
+    {
+      "type": "postcard",
+      "start": 418.0,
       "in": "blurwash",
       "layout": "wide_portrait",
       "photos": [
@@ -252,79 +216,103 @@
       ],
       "lines": [
         {
-          "text": "WORLD CUP FINAL",
-          "at": 167.7
+          "text": "July 4, 1954 - World Cup",
+          "at": 469.5
         },
         {
           "text": "Rain turns pitch to mud",
-          "at": 174.1
+          "at": 478.0
         },
         {
-          "text": "Screw-in studs win 3-2",
-          "at": 183.3
+          "text": "Miracle of Bern",
+          "at": 528.5
         }
       ],
-      "foot": "Rudi turned down the German coach months earlier",
-      "end": 190.08
+      "foot": "Rudi turned down Germany months earlier"
     },
     {
       "type": "living",
-      "start": 190.08,
-      "in": "grid",
+      "start": 502.0,
+      "in": "cut",
       "image": "adidas_copa",
       "label": "Secret Weapon: Screw-In Leather Studs",
-      "label_at": 190.7,
-      "zoom": 1.09,
-      "pan": 24,
-      "dark": 0.06,
-      "end": 218.34
+      "label_at": 504.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "plates",
+      "start": 570.0,
+      "in": "grid",
+      "plates": [
+        {
+          "img": "puma_suede",
+          "ring_at": 570.9
+        },
+        {
+          "img": "jesse_owens_1936",
+          "ring_at": 571.5
+        },
+        {
+          "img": "puma_shoes",
+          "ring_at": 572.1
+        }
+      ],
+      "card": {
+        "head": "1968 MEXICO CITY",
+        "at": 571.0,
+        "lines": [
+          "Horst vs. Armin Dassler",
+          "Shoe spies & locker payoffs",
+          "Puma Suede hits podium"
+        ]
+      }
     },
     {
       "type": "year",
-      "start": 218.34,
+      "start": 600.0,
       "in": "cut",
       "image": "pele_1970",
       "year": {
         "text": "1970",
-        "at": 219.2,
-        "side": "right",
-        "info": "Puma breaks the Pele Pact"
+        "at": 600.5,
+        "side": "left",
+        "info": "The Pele Pact is broken"
       },
-      "foot": "Pele ties his Puma boots at kickoff",
-      "end": 245.92
+      "foot": "10 seconds tying Puma boots at center circle"
     },
     {
       "type": "plates",
-      "start": 245.92,
+      "start": 678.0,
       "in": "bfly",
       "plates": [
         {
-          "img": "rudolf_dassler",
-          "ring_at": 246.82
-        },
-        {
           "img": "adidas_superstar",
-          "ring_at": 247.42
+          "ring_at": 678.9
         },
         {
-          "img": "puma_suede",
-          "ring_at": 248.02
+          "img": "bolt_berlin_09",
+          "ring_at": 679.5
+        },
+        {
+          "img": "puma_hq_vision",
+          "ring_at": 680.1
         }
       ],
       "card": {
         "head": "EVEN FROM THE GRAVE",
-        "at": 246.4,
+        "at": 679.0,
         "lines": [
-          "1974: Rudi dies \u00b7 1978: Adi",
-          "Football & hip-hop icons",
-          "Rivalry refuses to die"
+          "1974: Rudi \u00b7 1978: Adi",
+          "Run-DMC: My Adidas (1986)",
+          "Usain Bolt: 9.58s in Berlin"
         ]
-      },
-      "end": 259.54
+      }
     },
     {
       "type": "postcard",
-      "start": 259.54,
+      "start": 733.0,
       "in": "blurwash",
       "layout": "hero_center",
       "photos": [
@@ -334,86 +322,66 @@
         },
         {
           "img": "bolt_200m_09",
-          "label": "Usain Bolt (Puma)"
+          "label": "Usain Bolt \u00b7 Puma"
         }
       ],
       "lines": [
         {
-          "text": "GLOBAL EMPIRES",
-          "at": 260.0
+          "text": "2008 Beijing & 2009 Berlin",
+          "at": 735.5
         },
         {
-          "text": "Adidas rules football",
-          "at": 260.8
+          "text": "9.58s world record",
+          "at": 744.5
         },
         {
-          "text": "Bolt shatters records",
-          "at": 264.6
+          "text": "Same stadium as Owens",
+          "at": 748.0
         }
       ],
-      "foot": "From a laundry room to billion-dollar icons",
-      "end": 267.8
-    },
-    {
-      "type": "plates",
-      "start": 267.8,
-      "in": "bfly",
-      "plates": [
-        {
-          "img": "adidas_samba",
-          "ring_at": 268.7
-        },
-        {
-          "img": "puma_shoes",
-          "ring_at": 269.3
-        },
-        {
-          "img": "bolt_berlin_09",
-          "ring_at": 269.9
-        }
-      ],
-      "card": {
-        "head": "TWO IMMORTAL BRANDS",
-        "at": 268.3,
-        "lines": [
-          "Built together in 1924",
-          "Forged apart by fury",
-          "Shared workbench, split town"
-        ]
-      },
-      "end": 276.82
+      "foot": "73 years later \u2014 full circle"
     },
     {
       "type": "living",
-      "start": 276.82,
-      "in": "cut",
-      "image": "adidas_outlet_2016",
-      "label": "Adidas \u00b7 Herzogenaurach",
-      "label_at": 277.4,
-      "zoom": 1.08,
-      "pan": -22,
-      "dark": 0.06,
-      "end": 282.08
-    },
-    {
-      "type": "living",
-      "start": 282.08,
+      "start": 756.0,
       "in": "cut",
       "image": "puma_hq_cox",
-      "label": "Puma \u00b7 Across the Aurach River",
-      "label_at": 282.7,
+      "label": "September 2009 \u2014 Peace Day in Herzogenaurach",
+      "label_at": 757.5,
       "zoom": 1.08,
       "pan": 22,
-      "dark": 0.06,
-      "end": 288.2
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 824.0,
+      "in": "cut",
+      "image": "adidas_outlet_2006",
+      "year": {
+        "text": "2005",
+        "at": 824.6,
+        "side": "right",
+        "info": "Adidas buys Reebok \u2014 $4B"
+      },
+      "foot": "A Bavarian village dresses the planet"
+    },
+    {
+      "type": "living",
+      "start": 844.0,
+      "in": "cut",
+      "image": "adidas_outlet_2016",
+      "label": "Adidas & Puma \u2014 Herzogenaurach Today",
+      "label_at": 850.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
     },
     {
       "type": "endcard",
-      "start": 288.2,
+      "start": 887.5,
       "in": "tvoff",
       "title": "THE SNEAKER WAR",
-      "sub": "Adidas vs. Puma \u00b7 Herzogenaurach",
-      "end": 296.0
+      "sub": "Adidas vs. Puma \u00b7 Since 1948"
     }
   ]
 }
